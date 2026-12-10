@@ -1,14 +1,284 @@
 {
-  "updated_at": "2026-12-10T03:11:28.186976+00:00",
+  "updated_at": "2026-12-10T22:54:45.219493+00:00",
   "items": [
     {
+      "id": "f08c9964231e531a2666105fefdd31a2e66fe5a2b161192e5a3edce203be80f1",
+      "title": "The Game Awards 2026 Sale Offers Up to 90% Off PlayStation and Xbox Games - TwistedVoxel",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ha1dSLUVKb19xVnlFY3A3NTNNXzhnajJrdmo5OWlKWmpDZkdaRXZaOHd0N001Y0lSMmVZSVhFVzBHdkJXZHNWejVZb0ZrXzRfazFCQ2JXSFRtWVpPTGtsWlJQQjRCWGRZVG5QeTA3RUhCal9nWURZ?oc=5",
+      "summary": "The Game Awards 2026 Sale Offers Up to 90% Off PlayStation and Xbox Games TwistedVoxel",
+      "published": "2026-12-10T21:11:32+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "44403565a1dd75471e4b903ce43f763fc2b1c932251365e2f852beb6fada60fd",
+      "title": "Hora EXACTA de inicio de The Game Awards 2026, para ver los premios a los videojuegos desde México, Argentina y el resto de América Latina - TV Azteca",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZEFicHNrS1VzVng1RThIbjdTNEJpbFVfLW5sZjVUQVlidDIyYkR5Z1BOcVBGRDB4V1hybHN3TnBqcWJRY2hLWXVyRnFQcnlJU21HNDF1cklvd21TU2VnOVc5SHFndmtWWGpTX1VZMlA4WEpwWEtWTGg3UjJTTFVVN0NhM2ZRSVBhTkplQVZxcEFDNnJBaExYM3ktNVVpU2FnLW5LWTljbUk2dVU3ZEM2WVNEOUVqVEQtcU1TWndqZDBaeHlqb2U5bVAzUG0zVmE1ZG9GQ1ptOURJMGdTQlpyRi1FMFN5UWxXLWsxOHQ3cnVaVm12dXkzXzJ4YS1qbWIwaGMyeGRRQThLQ0NyS3JNRklRNGNWMVVJTzE0?oc=5",
+      "summary": "Hora EXACTA de inicio de The Game Awards 2026, para ver los premios a los videojuegos desde México, Argentina y el resto de América Latina TV Azteca",
+      "published": "2026-12-10T20:50:34+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "cfa1d54c31b31f406c01038377e6ec191d8f113b7c995a2c5609302d5fb403b9",
+      "title": "Gears of War: E-Day se actualiza a lo grande, recompensas y nuevos cambios de la Gnasher - Generacion Xbox",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEM5cHFBVU5jSElCWHRHRC1XVjB2UmhYa1I4Y1EwZzA1aFFrMVhGa2MwRGpWRGtySm5aTG83NlJVMXlLcjQ1RGprZjR1cmY1cnpSM1FuWGxBc2FTZHdJajZZNWk1M3FtRng0RGlIV0RCRDNZckZEM1kyS1g5NVM1YmZhQTM2dE9paGdhR2N1TUlmQ0lKQkdtcGhmUWNFNHl1c3RKM3ZBOWQtcUx4c09VSWJ5Tko?oc=5",
+      "summary": "Gears of War: E-Day se actualiza a lo grande, recompensas y nuevos cambios de la Gnasher Generacion Xbox",
+      "published": "2026-12-10T20:41:16+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "9a362075018e4101a54cc2cd0e3089a15d4e986b0f8e5c7d9cee85701f15367e",
+      "title": "Microsoft plans Advanced Shader Delivery for Steam and Epic - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVExlcm5QS1J0VVEtM2k2SDZRNkxGQ3kxcFU4T1cyWWM2cnNqR3N1bHNaSExPYllsRnV1VHNpSVVXNGFIcnJudnZHUWxxR1o4dUFORGg4eFBBZ1k5OVVOeXFaaThERldETW0tbjR1TWJrMWVQbWplVFBFNUg3Y2ljOHo5UFZBMGtIYWw3eG1R?oc=5",
+      "summary": "Microsoft plans Advanced Shader Delivery for Steam and Epic NeoTeo",
+      "published": "2026-12-10T20:32:22+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "2e7744353f5e11db107beca62b2c1d23e851784fa2f16f809d7c712713c2258d",
+      "title": "Microsoft planea llevar Advanced Shader Delivery a Steam y Epic Games Store - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnpGc3lhQ0lIYzRNdDZyOFVXTUlsNDRLb0hNNHo2OUg1ZEFDcm9zZXpab0RmSkl1LThJMWtKaW95NERmazZTd0NlWnJtSGE3MWNnMTJ1Z1ZUTHVtZVNBQzNrdVFEZms0Mk9sV2djX0R4Z0tkQ2dFUGROUjlTYUVZelRKM3JzUUNuNHJGa3VUWS1aMU9QVGsxRkNEOV9lRURET2Z3?oc=5",
+      "summary": "Microsoft planea llevar Advanced Shader Delivery a Steam y Epic Games Store NeoTeo",
+      "published": "2026-12-10T20:31:36+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "f46e152ce6f4b096e7998d8cb35a26ea0104a8ec1b6f9d222db187d100d26f63",
+      "title": "Gears of War: E-Day December 10 Update Released – Full Patch Notes - DSOGaming",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjAxSld5Mm5lcC1CbXNReU1WZ1lLRkxZVDU2UHBkcmJtUzYzazN5cU12UGRTaVZfdFFiSDBNRUVvMHhGQWFQc0RGN3gwZlAta2U5alNtYUg4eFJnODhaUkZSbkRZQ3dfX0Y4cUxsMEYyRVcwTnJoR0h3MVpiVmJ0bDRyZmlQNmZvcUN1eEF3SEpMbHJFSGNKa2JjWUhiRUNFU1E?oc=5",
+      "summary": "Gears of War: E-Day December 10 Update Released – Full Patch Notes DSOGaming",
+      "published": "2026-12-10T19:18:17+00:00",
+      "source": "The Coalition",
+      "category": "oficial"
+    },
+    {
+      "id": "55daf1c021e0ce8cc6afa1c575dc1ad10ea2d41842e405573c895a6d113b9392",
+      "title": "Microsoft’s 2027 Windows gaming pitch: more speed, same PC - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9KRl9OYkNOLXpKd2hoaGRxT09xTFhWWjhOX2JBUGljSjdkdjh5bXJUUWc1bGZsQi1mUXVjT1ZPNGVYMF82?oc=5",
+      "summary": "Microsoft’s 2027 Windows gaming pitch: more speed, same PC Digg",
+      "published": "2026-12-10T19:09:29+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "bd64308aa079ba9f9ddf6f3b88c5bb4ce36693ec00a5dab58bebcf3a3d2475b1",
+      "title": "NUEVO ENEMIGO en HORDA SIEGE - DISTRITO OCTUS | Gears of War: E-DAY !!",
+      "url": "https://www.youtube.com/watch?v=eewgSS12gfU",
+      "summary": "",
+      "published": "2026-12-10T19:00:31+00:00",
+      "source": "EMK KrAuSeR · YouTube",
+      "category": "creador"
+    },
+    {
+      "id": "b2ec87954ed8273de3985073b436ebd4eb0c258066124256cb1e687ee784f34a",
+      "title": "The Game Awards 2026: nominados, horario y dónde ver la ceremonia - Xpectro",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3BtOUhycy1QYkJUczhJTFF4WmdzU200d1F4bWZtdXNYeTZlSFgzTFMwV2RYZGRGQUhrSU90azJvUHgzU0dlbG94V1pQMmJ4UTQ1TEFEUWFEQ2pkM2g4aHNOZGZxaGgtekZRbVRwWk1oTmJtcmp1VHdpRnhSUkYyNTdqZTByOWpKa2VGYjJWNA?oc=5",
+      "summary": "The Game Awards 2026: nominados, horario y dónde ver la ceremonia Xpectro",
+      "published": "2026-12-10T18:53:40+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "08f0f7d44e4da2b3749ebfce998a364e9d6d2ff0115096c42561fe6003592741",
+      "title": "The Game Awards 2026: horario, dónde ver en vivo y lista de nominados - Periódico Zócalo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGRTT3JPRmJKbGY1QmhCOG81MXhoTXVpOEVfTnp3NXY2dUNJZzBqckd1bTVyOUtfM0VTcGJKUDduRENDOEJPZ3lFSXF0OEZRWF8tOXNWV0RsR2taZjh4SDQ1T2NlaXJMemdLYlRPMFR3X0RERmlqWGMtVEVCdy1OQmN5V3o1bWtBQS1NWGMwMXItYzZmb3owd29R?oc=5",
+      "summary": "The Game Awards 2026: horario, dónde ver en vivo y lista de nominados Periódico Zócalo",
+      "published": "2026-12-10T18:44:56+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "c63657c9ac9f05497107034c76e65628a45aa9c6e149a818dae302bffdec4e06",
+      "title": "The Game Awards 2026: horario en Honduras, dónde ver y lista de nominados - Televicentro",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlA0eHJvaUVWSERWemgwamdFQlBvSmphVlZDckY2b0ZzWVZIV3AzZUI5d1BoOEF1Xzk1TWRKQnRBNG9WWkkxOENRQ05FQlQ5dEt3RVZOUWd6dElKOTdBS2ExXy1JVktZbWEtNWNwZHFqS1VZX25tYXlzbHZYUXFTUkRwSTBNTnVnQm9VaUhXRndvdWtOX3czZ3BZbG9hd3lpTWZfLTZmM1g5WC1IYzhzXw?oc=5",
+      "summary": "The Game Awards 2026: horario en Honduras, dónde ver y lista de nominados Televicentro",
+      "published": "2026-12-10T17:43:50+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "b227240c9cfe4ebfdf2e2ac6378c8585a7046ef305f144b5004781aa9ba41b80",
+      "title": "Gears of War E-Day controller pre-orders open at $89.99 - Tbreak UAE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0lGUUxKUDFxUHJYQ1ozYUx6SklRemtsLUpLaExsYjE2UUxEaWVNQXRPdzJDSDEyQlQ4SDVUS042Z185WklOSkNRQlAxVnRHbmhrbVlyMjRTczBvYUtMZ25EaEhMWjhCS014Vndzd3JIWU95enNNT1FncEFIdTQwNkQyOGdWZw?oc=5",
+      "summary": "Gears of War E-Day controller pre-orders open at $89.99 Tbreak UAE",
+      "published": "2026-12-10T16:52:33+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "baca3482d824712f06e2696b57bcc1354a75595ecb47fe93f25c10175f1e3c50",
+      "title": "When do the Game Awards 2026 start UK time? The full list of nominees and where you can watch live - The Scotsman",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWhBMFVWNWF4QmZKM1Qtbk42M1V4SUY3a2lhWTYxWDkzWHRLcVNYdDlpMnZIRFFGTU1yUDdyLTFJaS0zZmJkSkpodGlFamRYVGJRQUJoYzZydkdTaXNkY1lfN0cxRU5FdFVoenYzSGhCWGs1c2VjanFKMWRRV3dqS1lqNFVUUzNH?oc=5",
+      "summary": "When do the Game Awards 2026 start UK time? The full list of nominees and where you can watch live The Scotsman",
+      "published": "2026-12-10T16:40:00+00:00",
+      "source": "The Coalition",
+      "category": "oficial"
+    },
+    {
+      "id": "bc07ec3693083cea408d43127333cf0e74bff973da7df984068cf45a93b28952",
+      "title": "Advanced Shader Delivery en Steam y Epic hará que los juegos abran hasta 10 veces más rápido - HD Tecnología",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XMUNSZ2E1c2hXeEl1ZzVtZFItUDlBZW93WU1CZWlIc3dvMnNIN2p1Vzd0R0czaGRtU200WmhOSkhNdHpDaWNjYzFleU1KZ3AxQ3ZYLTI1YkVKcUJhcF9mVUFKdG9Edi02b25DNEVibkp6Z9IBd0FVX3lxTFBOOWdTa1MwQXRCbW96MFJYRU5NbGtoODJlNjJlT05aektTSENNNlJWblJ0dWxqLVBONHZXS0RmdTVxVjczakRRZ3E5VTVBQVBCWmp1UDJaSExqTC1RVnV6bTg3OUJnWHVrLTlYUk9aTVVWeVdEQWxV?oc=5",
+      "summary": "Advanced Shader Delivery en Steam y Epic hará que los juegos abran hasta 10 veces más rápido HD Tecnología",
+      "published": "2026-12-10T16:00:28+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "d55260c62f26ba0c0134e6e9a67a11114f9ab6c17a8b1703a094c9620ecb580c",
+      "title": "Qué es Methodical Games y qué rol tendrá Halo Studios en la nueva etapa de Halo bajo Activision - Alerta Geek",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnpMMlBuTWtZRUIwRERxMW1KRlRES280d05HYUllVG5NTkJURmRLeUY3aFYtT25RcUlTeU1qbnItX3RTRDNLOUlNVVJZVkc0ak93LUd1Q1J0eU1sdkxDeWxVS1JIS2tnYnZwS2JJUWRrWHNsaWttbE9WaEg1YmhYY3d0czBiWXFGRnl0REJjcXl5amF2SEszYkVncWxEN1dJQ2pWNkdLdWhLa0JlX3RkMWZDUGd2d1VLclNtRVFueEZZcTM0dzdPTlFieGZyVW5Ub2FKTdIB3AFBVV95cUxNWERYdER5RDF0Y0pCVGtYT204cFNCblZwei1PSkJndHJnVGx5ZE5CX0pzU0p0RC1uaHg1V1ZyN0xEWFlKTGN3bGZtZHFKWUJiYUN0VHNvR2E1Rk1OUjRDM2ZrZ0tDU3hoN3J6QmM3V0lUelJnWTd0dHRyV3pSYTIxd0l1QWtwYkp5RHk3NlJjQzhXclk2cVNrYXQtZWJaUGxjNndWNm0tNzA4ejMyc1E5a0RidEhSWmhnTTFwbjhsTW5YOFdpY210LThRRVF2YjNEY2hzc3lWZTFobjF4?oc=5",
+      "summary": "Qué es Methodical Games y qué rol tendrá Halo Studios en la nueva etapa de Halo bajo Activision Alerta Geek",
+      "published": "2026-12-10T14:54:25+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "8a2b987fc174da9be8e42c46e19b2256ba8c5325cd227599a1328dd1851cc0e0",
+      "title": "Todos los nominados al GOTY 2026: todos los candidatos a los premios de The Game Awards - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkVVSUgtYUptZElmR2hWUjJmZG4wQU5UdUdQMV9pVkw4ODg3cGM1eXF4STJ1dDBabEtkNWEtMThOUU1pVGYyZTJlLVZDcXBNREwxdV9CVUJ0LVJZRHlBTElmbTVjZDlsbWVXb3VnZEJjMy1nNVVGaV93enV0T2dmdUg5U1hrS0hLTXUzazY0anN5LVQyWVExcjJ0TTlJRUpkcXNSb295QlJ5MTNSaXhkeDVrczVOMzJiVWxHenIyUUpNNkVvWjE1UW9jeW8ycjZ4aHdVVDJwWUtoS0ZTRUNJbjQwTWXSAeQBQVVfeXFMTW5FVUlILWFKbWRJZkdoVlIyZmRuMEFOVHVHUDFfaVZMODg4N3BjNXlxeEkydXQwWmxLZDVhLTE4TlFNaVRmMmUyZS1WQ3FwTURMMXVfQlVCdC1SWUR5QUxJZm01Y2Q5bG1lV291Z2RCYzMtZzVVRmlfd3p1dE9nZnVIOVNYa0tIS011M2s2NGpzeS1UMllRMXIydE05SUVKZHFzUm9veUJSeTEzUml4ZHg1a3M1TjMyYlVsR3pyMlFKTTZFb1oxNVFvY3lvMnI2eGh3VVQycFlLaEtGU0VDSW40ME1l?oc=5",
+      "summary": "Todos los nominados al GOTY 2026: todos los candidatos a los premios de The Game Awards Diario AS",
+      "published": "2026-12-10T13:42:32+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "2be8a1ff5385cce492c538737379b0686958f4f93858f1e5af6a2da714fe1d1f",
+      "title": "¿A qué hora y dónde ver los Game Awards 2026 EN VIVO HOY? Ocarina of Time, GTA VI y Resident Evil son favoritos - El Financiero",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1hpSHdZeFFtVG1Xek1mSGZvTGJOYV9jQ2ZPM1YyYXRhbUR0NHNEYjBDTDlCQm56UFBDX0k5eWdsZEwzWmRkbERTeDc2dW9xR1NfaF9ERHhobDRDeTZEWjVyUUQ3TTUtNXVrdGFHVU1CN3dseWgzN0VDcWRHbm1UckhpaDZWNnFNT19KeXNYMVFuRFlfQlJKOGowZldFcWkxYTVaUFdjMENNSlA2?oc=5",
+      "summary": "¿A qué hora y dónde ver los Game Awards 2026 EN VIVO HOY? Ocarina of Time, GTA VI y Resident Evil son favoritos El Financiero",
+      "published": "2026-12-10T12:30:00+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "3723be424ea4e6302cd6de282c864d81eba983830bd826559cbdb8d6d1ed855e",
+      "title": "Cuándo son los Game Awards 2026: horario, nominados y dónde ver online los premios GOTY - El Mundo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WkRiOHBmbEtmUFJGVWtZM0ZXSDdYQWRMWXFncW1JTVhtOTBua1pNUUJ4aHdyRTdrY3lJejlJMnR6R2ZqRk5ETmZ3NG12aVFXcTVGejVzX045QnV1cWd4ZVpkNWE5LVIxLUVMbWZzbmtERXhpTlpn0gF3QVVfeXFMUDlaRGI4cGZsS2ZQUkZVa1kzRldIN1hBZExZcWdxbUlNWG05MG5rWk1RQnhod3JFN2tjeUl6OUkydHpHZmpGTkROZnc0bXZpUVdxNUZ6NXNfTjlCdXVxZ3hlWmQ1YTktUjEtRUxtZnNua0RFeGlOWmc?oc=5",
+      "summary": "Cuándo son los Game Awards 2026: horario, nominados y dónde ver online los premios GOTY El Mundo",
+      "published": "2026-12-10T11:27:01+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "269a27b12c09ef998fa4080b564455aad372836f167fb62d0246a2307b8084b4",
+      "title": "Windows PC gaming: Microsoft says faster game launches - Tbreak UAE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tdFYxYnpjWDFlZzFkT3oyMlkxYWVJTjNvajRLUHNUb2k3dS1LXzlXLWpjUzFEX3Izcl9PUExmbC1NT05rRUxyNmhRMkhGQ1NyeFRXNEM1Y2N0cDFlRzZVdndMVHkxdFVDUXc?oc=5",
+      "summary": "Windows PC gaming: Microsoft says faster game launches Tbreak UAE",
+      "published": "2026-12-10T10:47:00+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "476d1bf96cc9ae0ef1098443fa8b5a6a955dfd865091fb29c3ead0116d75d58b",
+      "title": "God of War 1 & 2 PS3 HD Remasters Have Been Ported to PC - DSOGaming",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzluQlg2bnpZVlFUXzVjMlhTdEtSQUpkUlV1V05tYmRYUG91YUttN2pQdG1wRENkcEtOWEhpLWVmZF8yenByMVZDaUhqYmh1d0c3MXY4TWdJM3dkZWgwb2JQbXNXV2cyd2J4QU9zLWVETDdOUGM2cG1RUmo5U1doOWR6TXh4ZEItWDlwQUVaNA?oc=5",
+      "summary": "God of War 1 & 2 PS3 HD Remasters Have Been Ported to PC DSOGaming",
+      "published": "2026-12-10T10:34:34+00:00",
+      "source": "Gears of War · global",
+      "category": "noticias"
+    },
+    {
+      "id": "590c90ac0dc0ba4f14bd301a43cee9c60bdbfe11b90edfc49c64b3888d8f1cb6",
+      "title": "NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn’t Work With DLSS Frame Generation Yet - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFlsRG1rWEVtTTV5ZHM0T2ZSb0J1bklOc0pkRTRidE1LWlc5VWllUFNXWDBXazFYajR6NWstT3VOb0FyUFpNSjlMbXdqVXd2LUJUeTViTWNwdXZ1LWVvZTNoaUd3SUwzeExKODFHaVFIVkQtcnQ4VmNOMWx4czB6eXVOY2_SAYoBQVVfeXFMTWFTM0tNcnBuWmJITWFqQ2QzUWdmdXpTY3NjZEtYNnZUeWNrWm5KUkd5bjhvRUg1MzNRSThVZW56YlprdHZnTnE0SHpGR3hSMUhSSEc3QTgxVU44Y3pVc2FIOEg2VDVxRE9Mc2FDWVN4LVVPeHVFcVcxZTFKRlc4Z0RGTWF0V2U4Tkd3?oc=5",
+      "summary": "NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn’t Work With DLSS Frame Generation Yet Wccftech",
+      "published": "2026-12-10T10:00:00+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "402fdde8ba563b983d13ccb3819be81a77e1854fcf697a874a012363bbbc816e",
+      "title": "La Alexa Tablet 12 Pro baja a 349 euros en Amazon, un 30 % menos que su precio recomendado - Hardware Premium",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0hTMFdkdzNDQXgxU0pGbTFWckxEbno4WFhJZ05TQkVVWlJPOGJ5d2V1ZU02WmM3dTBKWk1wSjN2RmR1NUlKODlOMUtOTHU0c3lLc1U4T2V1V1RWQzduTnhZZGlaaHVSTEIzREg1M1BGWGRfTGQtakZzbi1UcHZZZk9veFNJMDFKTlFSVG01V1RIdURXMWJMcWluQQ?oc=5",
+      "summary": "La Alexa Tablet 12 Pro baja a 349 euros en Amazon, un 30 % menos que su precio recomendado Hardware Premium",
+      "published": "2026-12-10T08:50:00+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
       "id": "9f013a4940d39862eccff05fdab47d010c068ef4b2df3a152f0ee794869833c3",
-      "title": "EL CAMINO HACIA DIAMANTE | TEMPORADA 2 | EPISODIO 2",
+      "title": "ASÍ SE JUEGA CON COLE TRAIN EN GEARS OF WAR E-DAY | SOCIALES EP. 1",
       "url": "https://www.youtube.com/watch?v=m8tKFDW1OQU",
       "summary": "",
-      "published": "2026-12-10T02:57:36+00:00",
+      "published": "2026-12-10T08:48:56+00:00",
       "source": "EMK EyeOfTiger · YouTube",
       "category": "creador"
+    },
+    {
+      "id": "0f8f96501cff4b53533e1a4800358a815425349dba48f0c5f524e3a7c97ee1b0",
+      "title": "Las gangas del día hoy (jueves 10 de diciembre) en MediaMarkt, PcComponentes y Amazon: videojuegos, tablets, monitores y más - Xataka",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGRuSl83UzRZa3N5ZDV2dUw0NURpYVNucVVFTHBtLUlLaWxuUVhMYWRSRE9kN205X2p5b1pELXQ1bEtWNXllUEVxTmZWSWx3aVlMaHo2V2lqNlk2d3dDU0FJcktQVldjTEo1cWpOU0ExbjhMRFFSYURtOTVMVm1RRmIzZ1JrSnJUc2prMjdFS0FvRW1xYndleUVxRlBITm14X0dSM2hSSkxSanVIOFFxM2xkZzZhQzd4OFdPam9qREhRdmNfTDdmTdIBzgFBVV95cUxNRDZPVXhyOVlfVVRVS25aTG5yZGdIZWh5eEdRTWNiWE1kQ3dxUVhPcW04TXQyZ1RPZ0VTbHRKNk5QZWxwM3ZPOUZDb3JBdG1CRl8xLUhJSFlNUUFhZ0k3RjVseVZwUDVBS1NWcExxTUpaUjhvNzMwZGRLVV9Mc1NEZTNUeE5oZTM5SURta1ljYjJfRDdmU05DNG5XMFg0U3FmX0FXM281c25XY3doMmVZYXJFT1IzRUx3QTROd2poOHBST054Ykg5SGlwUk8ydw?oc=5",
+      "summary": "Las gangas del día hoy (jueves 10 de diciembre) en MediaMarkt, PcComponentes y Amazon: videojuegos, tablets, monitores y más Xataka",
+      "published": "2026-12-10T08:15:07+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "1b9efa1e8b48e38e95442d40ffc00e530b41e8e8f6d39190eaae0f1191e2cc6d",
+      "title": "Mafer Vásquez se roba todos los suspiros con nuevo video en redes - Televicentro",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWJLTGdqRklIODRjdDdYSTBtZWxsQ0JDWFRDNUxobkhWZFZDdXdTY09CM1M1c0d1dkdpTHI0cktBeHJGclNRdmRtclRxMV82TXJOU2NyclZsOVN3SDU2WFoxNndwX0NfdzVGTFNYcVRIT1NzMElXc3pSUWN5T2w0TzZJQXhrZ090NllyWW5KUUlhZw?oc=5",
+      "summary": "Mafer Vásquez se roba todos los suspiros con nuevo video en redes Televicentro",
+      "published": "2026-12-10T08:12:32+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "c5c9af4a8d754d76725f3f47187459e42372f14fe2c26ba7db197bd2dbd0c1da",
+      "title": "Microsoft details its biggest Windows gaming improvements, with more coming in 2027 - Windows Report",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDFSbkNvblhrZ2U3aGFmRUFCWDRJT3Roek5BTFluNldfamlOZ05GZnZZVXVuaExtYy05YmtQSnZrQVJsTklseVBDbDdRUVEzRGROVEF1X2c4M1Y0dFBvVjVUODBjc1lsbGZndDBWUUFYcGhVcWlqQVphU19KQlJ5d1o3czVkcXJhSThacHdEUWdkYlN0VlppUVZ5RHhTMzBlbHpBLUxkMzE3VWllRVE?oc=5",
+      "summary": "Microsoft details its biggest Windows gaming improvements, with more coming in 2027 Windows Report",
+      "published": "2026-12-10T06:40:30+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "743b10510c11322b731171953df3b983cad8b9bd759b531e1f5ea43b7d1168df",
+      "title": "Todos los objetivos secundarios del Acto 2 en Gears of War E-Day - Vandal",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHlld0FON0R6RnBhaWNXN0pYNEdrd2NFYU9WUHdfbFFKS1VDM2NVLVJZeHBiX3pBeGdZRnZIdWdSeUh4c2NpV2VOOTItUkhUTUlZcjBxeW0xMmRlcl9qaTRqbnAwM3JxM0lLZmRmbTRKcVJneXg5NzZmQ0VtUlNpN1I4Wm00ZXlpYnJ1alppWGJjVlJfREg4UVFsT3JvMnhiLTdVdjAzTkRjVE95YWhxSFhoVDJ4WXI50gG-AUFVX3lxTE90ZmNZMEI3LTJGTHBxc3NhQ0gzbnFZTWNLZlVpcU02VVFINFlQdHgwbWZKbGpXczJNNUpYNjJiV0lPbXRQM3ltMDU5SmtnbVdBQWhaaWxuUkFfTVpGdjNnZ05SRjlMdWJiU24ycTluTTNHWnl0WkxpRVh1SkNPTk9hRjB4Rll5RXlNX2xibUh6Zy1xOGRaUE83UDdaQmMtZkNjdGtSb3EyR2VvOEljeWpvUWRvQng5U0ZNRmFSTVE?oc=5",
+      "summary": "Todos los objetivos secundarios del Acto 2 en Gears of War E-Day Vandal",
+      "published": "2026-12-10T06:24:15+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "17cdcf8a0c859d941faa3319214eb54608dc1cca47fe07f80d73479e6c873efc",
+      "title": "Xbox Games Showcase 2026: Every Game Announced, Including Gears of War: E-Day, Persona 6 and Spyro - Tbreak UAE",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zMUt3S0loUU5CQW8wNGNRRUxUdWRtTWw5VFc5UUFJOG9vd29yY2hyYXdqSUxsRkc0SC1SazZKRURMZzV5YjZVQ0JtVzR0ckRFdzV0NTFubzhMQ0JmWTg5ZUJlVy0tUURiTVJGVkQxZVg1UTA?oc=5",
+      "summary": "Xbox Games Showcase 2026: Every Game Announced, Including Gears of War: E-Day, Persona 6 and Spyro Tbreak UAE",
+      "published": "2026-12-10T06:02:36+00:00",
+      "source": "Gears of War · global",
+      "category": "noticias"
+    },
+    {
+      "id": "f12ae63865bc88dfc6d510f2f0a0103e125a2cade8fd85ab181d6521ac735145",
+      "title": "Todos los depósitos de suministros del Acto 2 en Gears of War E-Day - Vandal",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbU1BX2FTNVVUMEVCN1lVLVRSU05aSWVBUnNLenRjc1oteDVoTGlPdU9nVTRjZUZYMjUxaU9JWHRxX1hCRC1aTmdtYnNGcWNOeTU5OXVJZVhDa0loOXdyVTFTS3BiUTFfeDg1VlRQNlZJSGw5dkZCU3JmMzJlV0d5cmNCSGlSczR3aXpuSTdPaUt3dVgyU1pqMVdpblByYnFwSjc5a3oyc3B4cnFqRV9Xckc2WTVNaHZCZ2oycdIBwgFBVV95cUxNby01QWdRUEdUUE9QUXI0RnNxNGx0b1kxUjFRUmVIbzhvOW9nQlFXcGJVa0tpVGxwVFFwM0g4LTZuSFBkdDkyQXI4UXUweHlKcjM5bGxKLTRpVkVsS0xwU0ZlWDdBLWZ2Q2toUUhlSXljYng0WDE4cDh6V2F1UEg0eFBCeE50UlRhV2pRaTZydmJDSWFqZGVFQl8zazBWLTJvQ0hHTFRlSlo1QmZ3TWFmdjNKemFQcWlLSXZDUmFEMmlrZw?oc=5",
+      "summary": "Todos los depósitos de suministros del Acto 2 en Gears of War E-Day Vandal",
+      "published": "2026-12-10T05:00:38+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "9e5dfde7f96c1712bbf67c6ea0569fa12a789148c18dd90cc386fbc5f6d9321e",
+      "title": "The Sound of Survival in Gears of War: E-Day - Content + Technology",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0p0TVo3VG1LOEFRVVlDTWdhZ3pTSnpiUjNmODlFS3hLOTZ0YWpFYjBGelVkeE5kUlg1ODh0LTUyZzFIVjVOLTU4Nk9XZ2U4ZTE5ZFhzaF9kMGdKdGNHNlhZYWpZVVVwd0VHMUZZRnVTRXlnWFdrWVZQVzBDYXpYX29XOU9OV0E4a0hQZ2ZfTlQwZHc5ckJlZ0xDMl84YWM?oc=5",
+      "summary": "The Sound of Survival in Gears of War: E-Day Content + Technology",
+      "published": "2026-12-10T04:30:21+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "0d7c121e345c44a7f744b3bf46ae81bd3bb5ffa5b8cd4e12600b5dffc2edbfd2",
+      "title": "Microsoft's Advanced Shader Delivery Cuts PC Game First Launch Times by Up to 10x, With Steam Support Coming Soon - XenoSpectrum",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BenZBb0JJdUI2X2hJQVhodG5PeGtzcjhra1NwMkJaRFpNWFRfNnhUNDlJVTRmNmxLdHctUXA1ZG9rOEFuaUFGdEZ6aVVnandxdTYzeVdGV1F3bUxkMXNQWWthVFA3eXRreHpSN09lNU1BUHc?oc=5",
+      "summary": "Microsoft's Advanced Shader Delivery Cuts PC Game First Launch Times by Up to 10x, With Steam Support Coming Soon XenoSpectrum",
+      "published": "2026-12-10T02:12:39+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
     },
     {
       "id": "8e79f532c6629de8987b670c14c0aebb7e78c2441f870fe2e6143fb06c9633d7",
@@ -20,9 +290,45 @@
       "category": "oficial"
     },
     {
+      "id": "a45d4f48a00d3896908fa171707140738f0bfe3df50d362d65593457399f4bfe",
+      "title": "Shopping for a Gamer? Here Are Xbox Gift Ideas for Every Budget - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02M1ZXYm5WMzB2SVVWVVFnOGdyWEY1QnBFazUzX0xaRmI4UVROV0ZpWHl4QndwcXJDQjZTUzBUczhJbWZpVTVTVEhGMjZjb3ViSGVTTDlndk13d3lGZ2ltNjZOSV9Wb1lOYVBTSFI0SHhlSC1ZV3NEVXRUZ0tjSU0?oc=5",
+      "summary": "Shopping for a Gamer? Here Are Xbox Gift Ideas for Every Budget AOL.com",
+      "published": "2026-12-10T01:38:00+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "abea5b776cf15d5dff2bcb7a5f02cae0ffcb80fa2f850e073e167c71c88794d2",
+      "title": "Paprika Lilith: la tiktoker que perdió su trabajo por una broma con chocolates - Televicentro",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0JMNVQxeldtbUJCS3FCNkhjWUR1bU5OSHJMRUwtelpRdVg0ZUJhcFR6MEx3Y3AwQzhyaWpMV2RaUTg3ZFdHUlhENUtQd0R1djhtMWpZbWx3TlJfVm9JREdrdTlOLWVKLTdlN3NBNGpodTBDby01SDduSnJ3MEU4NlVWcHZJXzcwd2ktc1BTb2QtdFFSLWJYX29Ga19HeGRhTEtESUE3RzJaVUYxOWlCR2YxWQ?oc=5",
+      "summary": "Paprika Lilith: la tiktoker que perdió su trabajo por una broma con chocolates Televicentro",
+      "published": "2026-12-10T00:12:34+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "6e2898f2245c8a1c3c63692c4150736fd95bd6006f76c3a89fbf0fa741c9c9cf",
+      "title": "Las tiendas avisan: así puedes saber si la edición física de Zelda Ocarina of Time tiene acabado metálico o no - Vandal",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWHk1d2E3NzNlOGo3Nlo1dERGZm9ITWliNmxHdHkzek04ek1iaVU1cEQ1VGVIVmdYeTdXRm5YRUlzMFR0RFVSTlBGT0dtbEZ0ODM5Q1ZYN243R2JJbHEtZ2Fhbkh0cWU1MklZMTIwWkJlMjZETEl3VFl5c2s1UjY4MEpYTzBiM0h3alVORlZlbHphNmlnVDNiNmw3YVdyM3ZrWkxsUFVBTUlKQjFxbDUyV2ViSTBhMDYwbW0xMjY1NHIwbzJYenVvX2x4bHc4bjhETlg5MExRNm5WQlI4R2ZwM0RoRWRMLUQ3dWtuZUE5UdIB9AFBVV95cUxQUlVGNnlsX0pPcmxCb3RmQU9wN0VtTTVwai1TZEtIWWY4ODY2WUVZdkJpdjY2X0VUa1R1djNZbmh0c1Z0WFgwOThaUEc5clZfQ2hVTzNnUGRmRndJWHFEMkZsdnlHckttTmVxVElzbUdvZjNnb2lQOWU3aTdpZE1OaFpMQ0RRNldpRUVrekhQSWJpSDFIbEhvb0ItcE1NbF9PblI2dkZ6T09fY2FEOUhpZWp6ZG1pNjZZeDhLWG0tcVNrZW96c2ZOZFBlTzFfZFVNbkg0RVRVT0lKZUNOMldSaGJMUFpvQ09BT0EtZDU3VTVpTEt2?oc=5",
+      "summary": "Las tiendas avisan: así puedes saber si la edición física de Zelda Ocarina of Time tiene acabado metálico o no Vandal",
+      "published": "2026-12-09T22:55:00+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
       "id": "d314a4cf3f5660bb64616827ad4cd6f7cdd910d53c6fc963793e92f6a71d8d6f",
       "title": "Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027 - TechPowerUp",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMVZ1THItNGhicXYxazNkcmQxbDhhSXR3dlJBZ18tQTRVU1B5YnpiVlIyZXk3NGlTWGdsWFlsT0dhUUpxWU1wT3E5RDl1ek40NnpMUGpnX0hVaFVFemYyNTZTYWFsQWRqTFAyUXZuR1pSSXk5cmN0WXBDcnFhR2VINnVPUTI1cVc1aTlMN0FrOTkxLWlCSnNmdHNrZ09GaEpsTVVmMG1kdW81UXM0cnBfSU5KWjBXeXVKVVlqRzZOODh3Y1NqWU9sV0xQUVY?oc=5",
+      "summary": "Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027 TechPowerUp",
+      "published": "2026-12-09T22:04:41+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "c36abb0e38bacab7c05f5b7e30ab8cd2fa3f9a9c0c97eb9d272a4fb6290a8ec8",
+      "title": "Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027 - TechPowerUp",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1pUQWNGa21VWlFiVktpQ3BISnZQTnBvb0ZQMHF5a2hGWXFkUHpwOUJzTW9LRkdIcnBZRnZlaFhsdEVFS002SFlSQ09wYm14OE4wR1Q4THIxM29jc0tocS1XdHNjdjhsUE43SnBFelA3c0oxWWQwN0tfNDh4YThRWjV1SzNzUHFYVnJSOV9Od1cxbDlaVTdmTVVLZzlxOTU0azliVWJzY1BldFlZZGZLWDVrcVl1RWEyWVRqZNIBvAFBVV95cUxNR1pUQWNGa21VWlFiVktpQ3BISnZQTnBvb0ZQMHF5a2hGWXFkUHpwOUJzTW9LRkdIcnBZRnZlaFhsdEVFS002SFlSQ09wYm14OE4wR1Q4THIxM29jc0tocS1XdHNjdjhsUE43SnBFelA3c0oxWWQwN0tfNDh4YThRWjV1SzNzUHFYVnJSOV9Od1cxbDlaVTdmTVVLZzlxOTU0azliVWJzY1BldFlZZGZLWDVrcVl1RWEyWVRqZA?oc=5",
       "summary": "Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027 TechPowerUp",
       "published": "2026-12-09T22:04:41+00:00",
       "source": "Gears E-Day",
@@ -74,12 +380,30 @@
       "category": "noticias"
     },
     {
+      "id": "bc8f4f89bdb46e412a860092785ea68384eed39e5482a3ffa456aca531d67b29",
+      "title": "God of War 3 Remastered Gets Unofficial Native PC Port - TechJuice",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUFweF92R2ctYmFzaFhiVUxvbDNQcmFpRmNIOW1hRktraUx2dGl1Y0ZjdzJyQm5PdnE5cGxHd2o4bzlCMjRyVXh4U1dpUWkzTHFyWjE3Y19TbVhMa1ZfQkxlRlFhNHJOOWhfbVdmQVJ5c3B1d0FNOWFTRDF3OGdONkhsLXpWQUE?oc=5",
+      "summary": "God of War 3 Remastered Gets Unofficial Native PC Port TechJuice",
+      "published": "2026-12-09T16:18:51+00:00",
+      "source": "Gears of War · global",
+      "category": "noticias"
+    },
+    {
       "id": "56cdb0e33bf409127130a319d8b873cc76ae81d6ad43c640c692cc8a13e977c8",
       "title": "The Best Shooter of 2026 - IGN Pakistan",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2FnVWIyVUtteHVVeHJEUzU3MWhCdDNVRnBFajhYbW1hNU96NEEtMXh5QzVqM0pYMUtlUmUtUGtkQjBoNWtIZzlLMUstVFdUT2JMTTlBQm1jdk5QQVF0cVdXMmNJWDBBdHl1WVdYQm1VLWU5UXJOLXZNeU9WVVJaMmRaSmFUc3dVWENDMg?oc=5",
       "summary": "The Best Shooter of 2026 IGN Pakistan",
       "published": "2026-12-09T16:13:23+00:00",
       "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
+      "id": "13ffd7fc300be32e1d9e8a3717931ce80985bd8179ed8521cccfda31fbb03ff7",
+      "title": "Gears of War E-Day Adds Classic Guardian Mode for 20th Anniversary - TechJuice",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHM2djV6R1pfUndMRkxCN3NUYmtvUjU0Z2NSR0VxZzk1VVEyMmlPN1V6N0VfVVJjN0FaZ3NoVENIbW5wdS1ucVBEZ1pTS2FXZGNFeVdKLUZBWnlvM0ZOVU9KQ2lPck9BRGVVSlhGbm11MExFa2VYUGNLdFhZdkZXS1ZIRURUSzViSXdjX0pPakVqRkVVd2s4?oc=5",
+      "summary": "Gears of War E-Day Adds Classic Guardian Mode for 20th Anniversary TechJuice",
+      "published": "2026-12-09T15:56:49+00:00",
+      "source": "The Coalition",
       "category": "oficial"
     },
     {
@@ -126,6 +450,15 @@
       "published": "2026-12-09T05:52:26+00:00",
       "source": "The Coalition",
       "category": "oficial"
+    },
+    {
+      "id": "9d0a742ca2ccac67d2c1b4736df37d297bed4c1381ae2f002eea85c68b650f46",
+      "title": "BAFTA Games Awards 2027: los 60 videojuegos de la lista preliminar - CineMedios",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGh6elM0S2tHRWtWNEdBQmJMS1RKMVdhbnpnQnpZb0U2X3lVNkl6bjlFUTZoeEdQUlFOSXAzWmdwYXl3Y1JtbGZzTGoyZWRDSlBlcHZfTUNhU25adXdaNFY5ZzZLdlVQWDl3WXRadVQtalN5cExxMkNYUjBTaS1LcmoweWw3RllGaEc2d3lKeHc5MDJHTUE?oc=5",
+      "summary": "BAFTA Games Awards 2027: los 60 videojuegos de la lista preliminar CineMedios",
+      "published": "2026-12-09T03:30:00+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
     },
     {
       "id": "4c3e81f79199d0c365bf8914e23c0a91e5679564099196e3c375f0fe1fb8e0b2",
@@ -200,6 +533,24 @@
       "category": "noticias"
     },
     {
+      "id": "c27c84526eae15865ebd798998ba9f01508b6a1514c58b193249c776f3c052db",
+      "title": "Activision pone el próximo Halo en manos de Methodical Games - Players4Players.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVU9iVTlKMFdzQTFnNmVyVk5zVUNNZDZrY2dLelE1WktiRzdfSjlsTHJZTUpka29GdVVEVEs0WW5PZlJzNVViel9ESjh4YUxRU2RZS3VlazQ1Q0xzMVMtSUh0Y0xhNDc1dzBvc1lsUEtXZTRHUlNNc0ZMcE1ua2MyVks3UW1qY0lQdkNaU05JMm90QXRwNGJoM3M3Z29nTlh6T1E?oc=5",
+      "summary": "Activision pone el próximo Halo en manos de Methodical Games Players4Players.com",
+      "published": "2026-12-08T16:18:33+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
+      "id": "ea392fdc844981453f32e894502f3ea309e7d5a0007339b16edf8a4ae02d4653",
+      "title": "XBOX presenta los nuevos mandos de Gears of War: E-Day para celebrar el lanzamiento del nuevo juego de la saga - Vandal",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZTVnUndOVzBoWkstUUg4bmVwWnVIYXV2aWhCMlFsdWZuYUlxdmlibEI5OGdsSHBBQU9XX04xaHBTVzBlRzNYLVk0WGhWd0g5QW15TTNGLUJYRlVZd1F6OUtrRHdHanpoUGRxUW9OZVczZlA1akpoMzFWVldQY1dTR3AzVFA2anlfa19pVUJEcEhwQ3hyVjdIODZDNkRZSWNWaG8ydkxEelJobldic2xqTmFDa3FqcVl6SkxZa0htVjBYT1cwTTZ6UVlKS1h4bEl1QWxPTG9KVG5BZGk5UURvcXdTTS1iR0MtVXptTWZB0gHzAUFVX3lxTE9yT2tEM3RKTmRDSlN4ckswNXdQc0Zqa2VpdVZuQXl0NUFxRG54NnczX0pxR2pyS21va1dmeG95eUdhaXZOdHFNOFFBazZRWUZ4N053VnlJb2ZyMnhocVJiYkdhbW5Wcm8zYmREdzR6ai1DbmlMU3lCWlF2Tk5ZMlRqeGxUUHNoWGhJY1dDYnFIVnJFR3JVTmtBaFVLalRjTEJkUjgyOVpfM0daTnY0Ql95aXAwNWdLNERDV0J6MC1rVDFtWnFRc2RBTkhQcmU3dkJmVEg3dnh6YVdaMzV4UWFaSmowZnMxT0JKNktJTkQ4RndzYw?oc=5",
+      "summary": "XBOX presenta los nuevos mandos de Gears of War: E-Day para celebrar el lanzamiento del nuevo juego de la saga Vandal",
+      "published": "2026-12-08T16:13:00+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
       "id": "6821683adceefb9a63c06d45afa43ccf0766f9b6fdc9c217c232c9d6419ad2e0",
       "title": "Xbox 360 emulator for Android runs GTA V and Gears of War at 30 FPS on Snapdragon 8 Elite - VideoCardz.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0Q3dGJvWnF2aEZ0U2pMYWd2dTVja24yZVpCcXVJSmF5OVBZaERVTWN0NUliT3dmbEpXQndkQV91bFdTRm03TFBMNEtQM3k0MHR0elZ2UlZLVDU3aFFWaXAxNWk4aXN6eV9MSGNqbUxWbFFzeEFjWGttdzhueG90WUFYMnJyMlQ4bThiRmVWbDhVZ3hmc0xuZzRWSjItb2ptN3llT2hBRUEyUmtoeV9aSUM5TE93d2ph?oc=5",
@@ -227,6 +578,15 @@
       "category": "noticias"
     },
     {
+      "id": "4f29c2895adc0d6c74651f75dbde4bf9ac6c13c2768b98de0803e3e0adcdfc27",
+      "title": "The IGN 2026 awards open their live with the games on the way - Anmo Sugoi",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90LWRBeHVPenBfeWpJWEI1YnhBV2NoTGx4VklnNmJObk05dS1NQWc0ajB6MVZ6akZJdWxHMEcyMzZLb3g2eFlLazdOV3V6bE1KdmtsYTNYQ3ZlNE9Wc0xxb1BOMGw?oc=5",
+      "summary": "The IGN 2026 awards open their live with the games on the way Anmo Sugoi",
+      "published": "2026-12-08T14:56:33+00:00",
+      "source": "Gears E-Day",
+      "category": "oficial"
+    },
+    {
       "id": "f1e98927e896ef54461222d944410dcb30c0dfdeb82a31956c03b9a8c324a825",
       "title": "Xendroid+ 0.4.0 Improves Android Xbox 360 Emulation on Android Phones and Handhelds - XiaomiToday",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDR2TFpDekl4eEMxOVp5dFJPT3dlWnA4dDFLZ0tpYWRSMGtQY3h0WUh5cDMwVE5oZ1E5S3ptVHdDRVNheFhBVnZfX2tQeGo2VmhCMXRiQ1VlaXM1RUlEU1pVd3ZQVGpwaXNoTmxBVVBsNHVWTWhvRUxzZ3JoaUZROEhNUzVtQUtSNFZORnN4T0x0Q1ZPSlZyMHkxNGpjQU9aMll1VWVxdEdLMjg?oc=5",
@@ -243,6 +603,15 @@
       "published": "2026-12-08T14:06:56+00:00",
       "source": "The Coalition",
       "category": "oficial"
+    },
+    {
+      "id": "1892b66dc9284809d3e56b202683c3b005b2cd1b2e4e5ff7f808d2cb861105cf",
+      "title": "DLSS 4.5 llega a estos juegos: ¿qué cambia para los jugadores? - ENTER.CO",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb082TXctRzNoRXJGanNHRXRybVByeDZybmVRU1pBTFh6RXZmVWZkS2FZcVl3QS1objkyaEZKaW94SjNqZjdkUC1neWN1dmxUOXR2QXp5dVRPSVlVUmdUck5NVkRsMEYwa2F4aEJTeWtjcU45OG5vaC1RdEFTT0tzRVpkbW9QWi1rNjNxYU5NXzZfaTkxbnNSQlRMbG5YNVl3MTRVSDZGdlF0YW12LVE?oc=5",
+      "summary": "DLSS 4.5 llega a estos juegos: ¿qué cambia para los jugadores? ENTER.CO",
+      "published": "2026-12-08T12:47:26+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
     },
     {
       "id": "636a587d4b77d3562b837bd17c9abb90a4699d04c4fc39cd3f4502db44bed52f",
@@ -299,6 +668,15 @@
       "category": "oficial"
     },
     {
+      "id": "0f24fc815316d783ba73b3c43690898615300102da7d4f45dfb562bc0aa58bd7",
+      "title": "New Halo Studio Revealed - IGN Daily Fix - IGN Africa",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWZBcnJQeVZkWW1ZN0JvZHhUWDJwRl9vbVZLX044TFdLQUkwTzlUWHVZTzJna0o4amhMM29pX0VPWDNqMnNCcnJGVEVlMkFucVZpNzlveXBEME1UM2pTb0dTbm0zZXl2N2NvX1pnaGtFVFJTVVlaU2xBWUtaQ0VodzZwb0NfSURPVW5fcnFrNjZySWhTZW4ydEp3?oc=5",
+      "summary": "New Halo Studio Revealed - IGN Daily Fix IGN Africa",
+      "published": "2026-12-07T22:07:34+00:00",
+      "source": "Gears of War · global",
+      "category": "noticias"
+    },
+    {
       "id": "a6992a7c4896ca083a683fb9cfc69484a12c483505e4727f941d64cc41657b0d",
       "title": "¿XBOX dará la sorpresa en The Game Awards 2026? Especialista comparte una mala noticia para los fans de la marca de Microsoft - LEVELUP",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVmdGOVRWNUJyTXZ4eFlxaVVJcmw5R2xjMWxHeE8takQ3ZllLVk9xQnZpN0ptRnNDSFhpdjFScXNnMTNaMXg1WkZkOGpVaGFaWXJobF9EeVI0RGc1YXl4b3NpZlZEQmMtMGN1QUhDbURwS183Y0RENEZUZVh1NEM2NGhuWG1GVTNJS0xRN1E4MkE5TFQxUkZ1cmdENFdEaEtNRDl6NTJmdFFmSGJJNXlnYVI0QjJwRk92UzBRaXhiQ1MzdkRYWm5yZkhMRjBOZENIVENPNG5aYTJMa0VIWGRhdkpob3U0MER4ZV9TYmRn?oc=5",
@@ -331,15 +709,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObm15TmxDRTA0YUFMYlZhWGlYQV9nYkZJWnluNXF3MTZqQ2RVVGhOdVctbmlqNTZuSmNSQ00xTTMxY042TGNGUUFFak15R3VlTW42QlEzVmRUeWJWQW5ZOVVidnE1clJFU3FuRnpqNk1ONXBJS2FnS0RfYzFxZWozeFZDSTQ?oc=5",
       "summary": "All Xbox Games With Mouse & Keyboard Support Pure Xbox",
       "published": "2026-12-07T20:07:34+00:00",
-      "source": "Gears E-Day",
-      "category": "oficial"
-    },
-    {
-      "id": "b227240c9cfe4ebfdf2e2ac6378c8585a7046ef305f144b5004781aa9ba41b80",
-      "title": "Gears of War E-Day controller pre-orders open at $89.99 - Tbreak UAE",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0lGUUxKUDFxUHJYQ1ozYUx6SklRemtsLUpLaExsYjE2UUxEaWVNQXRPdzJDSDEyQlQ4SDVUS042Z185WklOSkNRQlAxVnRHbmhrbVlyMjRTczBvYUtMZ25EaEhMWjhCS014Vndzd3JIWU95enNNT1FncEFIdTQwNkQyOGdWZw?oc=5",
-      "summary": "Gears of War E-Day controller pre-orders open at $89.99 Tbreak UAE",
-      "published": "2026-12-07T19:17:19+00:00",
       "source": "Gears E-Day",
       "category": "oficial"
     },
@@ -416,6 +785,15 @@
       "category": "oficial"
     },
     {
+      "id": "bca4a8b866584ea7c2758a3c084c7c5ac208c9e4888fc21be88de9d48fe0422d",
+      "title": "30 Best Video Games of 2026 - Rolling Stone",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOEVTVGFvRHJxTERRMExMSUsxeHBzNUt1VDNSRkJTS2lSQUV5M0xCdTZCVTNnU1BFX3hsQ2pFLTJNUlR5V2xpZWlMaFNaczc2aTI1N1F4aU5zR3dWRi14Rmtvc2FPaXIxelpzRGlYWFI1YXRwVm5qXzBMVFpQeFdjTU9WVHlhN3E1OGNWTVNUNA?oc=5",
+      "summary": "30 Best Video Games of 2026 Rolling Stone",
+      "published": "2026-12-07T15:12:56+00:00",
+      "source": "Gears of War · global",
+      "category": "noticias"
+    },
+    {
       "id": "5d2a026a8433c2d420b6f5b77352a2eba5a3ed47d81eb483fce71e8405290bc3",
       "title": "Get your hands on the 1:1 scale replica of the Prototype Lancer from Gears of War: E-Day at the Xbox Games Studio Shop - Gaming Age",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFhNWC1yRHRpNEd4ODFDUnM2Y0ZUNXZ3Q01sZmwyaElWRTNBajU4UFlnOUcwV1VmT1RvSndtdmp5dVBXN0JJVmdNeDRIZXVBVjhhQnZxVmZ0VXpfdGFfYlgwS0tVVVlrRG8zME5Oenc5U0tMTngzejhkUjI3d1ZuUGtjYTlFczIxZXB2T0JzNjk3cERMcTNmQ25nZlNXb2Vnd09Hd0xubEdTaWI2dlZzVHJMelREWldvOTZjTmZsVllNQ051SW1mMm44ZjQ2MVBlRXZ6YWVYSmZqaG9xal82cFRn0gHnAUFVX3lxTE1SMUYtMmJKYmRZVU5hdUp2T3dTaHZ3UmR3UlJmTzN2TTRQX3NITEdBQk8wRmdQTTFrbkc2ZlRfNDV3bi1EVTdEQkdqbE00QmduUU5lZTUzRm0ySUlyWkxzQ09RMFpZOW9fY0MyaTdkZlZWeF9KeGJfYXJULW52TVJ5OXZQb0ZxbkFtcXZCaHlXRm5DcDhLMWM2V2lGSkNuU1pZYTg1c0x5VGtNM01lZ2NoaUtldGtEWThJZkNpd3JwTjhWMWxnXzRIbktSTlQ1bG1uNUM5SEI2WHQ1NmlhcjVraDZxMG1xcw?oc=5",
@@ -452,6 +830,15 @@
       "category": "oficial"
     },
     {
+      "id": "0447b055c03d4fc76fed2ff3cf41b2ab9161d422186badfa0b4387318a0d84e1",
+      "title": "The Best PC Games (You Should Be Playing) - TechSpot",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LQUFvUy12MU9adWZaT1JlX29hZ3YxX2hxeUZId0I2RkNTbGZhQnhXM082a1VyelhGYzFGZWdvM2RFbDA3UDVfWlh5SWIwMG5qM0p6RXZZSmtCa0k?oc=5",
+      "summary": "The Best PC Games (You Should Be Playing) TechSpot",
+      "published": "2026-12-07T10:08:00+00:00",
+      "source": "Gears of War · global",
+      "category": "noticias"
+    },
+    {
       "id": "d56689fdeff639069b999526a8da6b019bf0cc87cb5efaa62f5589ae952bab09",
       "title": "Descuentos de Fin de Año en juegos para PlayStation VR2 - Real o Virtual",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGhwYktKZW5uaGNBeVVkVU5zdEplOFdkOGM2Q1RzZkZnVEFRR0c3RmhTUlREWG43TWpYemtRX0R3QXpHeXBieWN5V2NVWHgtWVAwc084T2tzUkF1VG5qZnFzUUxTWklhcXh2M2EtSUZPSWRrbDBaWlRmbklqUjBKUEhXdkR2bzFFaHNRV3VR?oc=5",
@@ -475,8 +862,8 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFRaUUU5OUUwWC1NSk93d0NzcW9ObGx1U09EX3FhV2hjb0lHaXFfMnhqaHYzSzJJd0lMUXo0NVVzNlZpRUJEQmNjRmIyOWZoOGJxd1ZQOVc2c1M5YXpnUERFTHkyMGx3V2M2amhteXgtYThvdnczdTNVNVE3VkhYeVVUTXl1VHhq?oc=5",
       "summary": "The Maddest World: Gears Of War at 20-Years-Old Wall of Sound: HQ",
       "published": "2026-12-07T02:17:14+00:00",
-      "source": "Gears of War · global",
-      "category": "noticias"
+      "source": "The Coalition",
+      "category": "oficial"
     },
     {
       "id": "645ef15bebf63e558a9a0f590b22cbabd02b2da5f60525688cc7f0c2759ea754",
@@ -695,15 +1082,6 @@
       "category": "oficial"
     },
     {
-      "id": "bc8f4f89bdb46e412a860092785ea68384eed39e5482a3ffa456aca531d67b29",
-      "title": "God of War 3 Remastered Gets Unofficial Native PC Port - TechJuice",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUFweF92R2ctYmFzaFhiVUxvbDNQcmFpRmNIOW1hRktraUx2dGl1Y0ZjdzJyQm5PdnE5cGxHd2o4bzlCMjRyVXh4U1dpUWkzTHFyWjE3Y19TbVhMa1ZfQkxlRlFhNHJOOWhfbVdmQVJ5c3B1d0FNOWFTRDF3OGdONkhsLXpWQUE?oc=5",
-      "summary": "God of War 3 Remastered Gets Unofficial Native PC Port TechJuice",
-      "published": "2026-12-05T07:50:29+00:00",
-      "source": "Gears of War · global",
-      "category": "noticias"
-    },
-    {
       "id": "b967b6f4b6db8a2a2e181f3de2a1f9234ec14f8053a287f61744dfa3cc2a2e55",
       "title": "'Gears of War' Movie Producer Teases Something Really Special for the Adaptation - MovieWeb",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFldEtEeEh4d2pjclVDOUpoNDhfa1NneTF0WWg1R1Z1TUJ2aEJ0S1FBS29fRFc0aU4zS2paTlR3SGZxQi1vSVF2MGRTaWZXelMyVEE2NlFScXpIcVVqVy01dzJPOWo2M0g1YW5rLXpBN3U5dkVvMGdscjVGYXdSZEpQcUt0NUhuRVVzVkhaSTB0UHc5QmpHWjloaTlZSUlmbE5MejdIeEswdw?oc=5",
@@ -911,6 +1289,15 @@
       "category": "noticias"
     },
     {
+      "id": "3c6bf26f4be9087ecc9e5d422e3f70efa222bd75344d6b514fa3bb82673d7edb",
+      "title": "Es oficial: Methodical Games es el nuevo estudio de Activision encargado del próximo Halo - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV2hpdjZyeGpPc3cycThrZXdGZmdLQlBoMEM0cU1DX3BSSzJ4QlZHOUQ1QXI4eldSOWpyR0xVRWJaRFZ1NTZ1d1I3M0tsVUkwZzVNaVd4NDI4YnF5Y0R5T3ItR3RSRlgzYnB1a2V0X1p2TXJIZHlDR0hkeHRSOGhtNE9qcG1ZNk02NEpQazhzdG1MZDNBNmpOdjNwQ2hiNTlNWDA5dFhlNmxsOVFBdkc0TTdoVDhNVUFGYkEtTFVqQ2U0VHlyYS1sN3REbmp4TzN50gHkAUFVX3lxTE1neVdqMzVBUGdyWW1UenA1ZGlfb1hLclJjQ1ctdEczUHBfcXc1YnphWVFtQzE5bEUzaG4xeEVSN0NzcUZwbGVVdVNiRGd4MmRMb2x2SEFrSzV1a2gxMnUzWXNzM0lNSjJVek5pM1lVbGZLUVg5ZjgxYmVJVTZ6cnBPb3pSYUlwVVlJdkxfUUxSam5oMllidERyZVVyZ2Jlc3FjX2ZKdWRaRzc0MC1wN1pHQkdFczhOTHd5SlpfSEVYdG5hcFZua3ZVWDViM21kdUx4QUN3UFBvLVB1ZDNBdFRUSzZGZQ?oc=5",
+      "summary": "Es oficial: Methodical Games es el nuevo estudio de Activision encargado del próximo Halo Diario AS",
+      "published": "2026-12-04T09:30:00+00:00",
+      "source": "Gears of War · MX",
+      "category": "noticias"
+    },
+    {
       "id": "3457084a9a5e680665a010c11737ea5fc6cb0c38645d9bd615488b976ab69031",
       "title": "Activision ha abierto Methodical Games para que se encargue de Halo - Instant Gaming News",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHZlcHNHYjdPdS1iajJCQkp5akZaRS1jbTkwd1ZuaFk0SUZVcUprcHEzdlItdzJCRlRqNkxlVkw3dlFkQzdQMGJ4T3JFb1MtaXlHUF9IeTRyZ3RDT1BsTFlrZmJIX0FtRFBhb2hjSkFXUk1XMXE2Y1p4eUQ4MURYLU40VEkxeVVhdkFmU2t4eEtLeGpyMHRBOHNHYUpXMDhnb2tPbWkzSnVxSlFNNTZzcUxCaVlRUHdHcGc?oc=5",
@@ -974,11 +1361,11 @@
       "category": "noticias"
     },
     {
-      "id": "17cdcf8a0c859d941faa3319214eb54608dc1cca47fe07f80d73479e6c873efc",
-      "title": "Xbox Games Showcase 2026: Every Game Announced, Including Gears of War: E-Day, Persona 6 and Spyro - Tbreak UAE",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zMUt3S0loUU5CQW8wNGNRRUxUdWRtTWw5VFc5UUFJOG9vd29yY2hyYXdqSUxsRkc0SC1SazZKRURMZzV5YjZVQ0JtVzR0ckRFdzV0NTFubzhMQ0JmWTg5ZUJlVy0tUURiTVJGVkQxZVg1UTA?oc=5",
-      "summary": "Xbox Games Showcase 2026: Every Game Announced, Including Gears of War: E-Day, Persona 6 and Spyro Tbreak UAE",
-      "published": "2026-12-04T04:37:06+00:00",
+      "id": "e2b8b04f9235bc5fc3aa9c77b39faaff7f3fbda83eb145b356f3b90a1e20fc12",
+      "title": "Activision Names Methodical Games as Studio Leading the Next Halo Game - OpenCritic",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUx4ZnhaUGQ2U1VKam9iU3hyNTRHY19MWFYxdzFDTEo3dXFndWNLd2lDZERjNGdoZ1pBNm5uNDRYbm5jYTZDdk9fN3FaS0JQN1VOS1lFcWpoTFlkYzZTM3hCcm5ZZmdjTDZaOGJXNVgya1ZqNTJmZURSOUE1eC1tWDVSTEczTlVhb0NvVkVwbktYQ1VVbFN1dV9MdlJBak9waGh2a2J4dw?oc=5",
+      "summary": "Activision Names Methodical Games as Studio Leading the Next Halo Game OpenCritic",
+      "published": "2026-12-04T04:10:20+00:00",
       "source": "Gears of War · global",
       "category": "noticias"
     },
@@ -1150,15 +1537,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVF4dkNvNmhKSGF4Z3JWVEVUZlNnLXdTMTRhTnk1c0ZYcDVPRTJWX1lzMnZiTW42RkZkNWxsSW4zZ2l1eUh4RlVIZzdoYXJsd3A3aVg5YlFGRUZLODRVdE9mQXlYUU0wdnRlSUd5NC1SdWI2Nm5tSWNJX1FsSVBEZ2FydWlNNDZCUnNla05jMmljUTRjQzJkazhCeEJUVVFYUlBVN05NdXphTXJoRDg0X2VuNkVlLV8zeGdmWWFqZTBad2IzZU92NV9YOWNoeGZtLWl6dW9n0gHbAUFVX3lxTFBjVU1zVGt3S3dqZHFfR1A1VFYxTXAyZjE5S1VJOGZETGJiMmdNMWw4Wi1pc2h2RTRaMTdvUHpoV0oxZ1FwcUI3dEJqN3NlU0lrQ0Vtd3VNMHdFcjMxS0FBSUc4V1JkYm9GS2RFQjF6aUkwTWFIbGFCN2M3c2Z4YjJ2TmRuU3NWc3hWNXhDZ0xyNlR1VU9obGZTMTJXRF9WaFY2cUNTNW9zbkVTY0Nucm5majlUZXh5dXhaWXJQR1JjZW5GRW54SElydHZLZzJPSWY3UnlOX2lnd1JHdw?oc=5",
       "summary": "Es oficial: los nuevos creadores de Halo ya tienen nombre y apellido. Estan conformados por veteranos de Call of Duty y Fortnite 3DJuegos México",
       "published": "2026-12-03T19:24:38+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "c27c84526eae15865ebd798998ba9f01508b6a1514c58b193249c776f3c052db",
-      "title": "Activision pone el próximo Halo en manos de Methodical Games - Players4Players.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVU9iVTlKMFdzQTFnNmVyVk5zVUNNZDZrY2dLelE1WktiRzdfSjlsTHJZTUpka29GdVVEVEs0WW5PZlJzNVViel9ESjh4YUxRU2RZS3VlazQ1Q0xzMVMtSUh0Y0xhNDc1dzBvc1lsUEtXZTRHUlNNc0ZMcE1ua2MyVks3UW1qY0lQdkNaU05JMm90QXRwNGJoM3M3Z29nTlh6T1E?oc=5",
-      "summary": "Activision pone el próximo Halo en manos de Methodical Games Players4Players.com",
-      "published": "2026-12-03T19:23:04+00:00",
       "source": "Gears of War · MX",
       "category": "noticias"
     },
@@ -1359,15 +1737,6 @@
       "published": "2026-12-03T17:00:00+00:00",
       "source": "The Coalition",
       "category": "oficial"
-    },
-    {
-      "id": "1892b66dc9284809d3e56b202683c3b005b2cd1b2e4e5ff7f808d2cb861105cf",
-      "title": "DLSS 4.5 llega a estos juegos: ¿qué cambia para los jugadores? - ENTER.CO",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb082TXctRzNoRXJGanNHRXRybVByeDZybmVRU1pBTFh6RXZmVWZkS2FZcVl3QS1objkyaEZKaW94SjNqZjdkUC1neWN1dmxUOXR2QXp5dVRPSVlVUmdUck5NVkRsMEYwa2F4aEJTeWtjcU45OG5vaC1RdEFTT0tzRVpkbW9QWi1rNjNxYU5NXzZfaTkxbnNSQlRMbG5YNVl3MTRVSDZGdlF0YW12LVE?oc=5",
-      "summary": "DLSS 4.5 llega a estos juegos: ¿qué cambia para los jugadores? ENTER.CO",
-      "published": "2026-12-03T15:27:11+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
     },
     {
       "id": "e6b3d2d6593a8f8fd39ac7e3fe0166ec7a92897382cddb3708932896c27cae55",
@@ -3213,162 +3582,27 @@
       "published": "2026-11-27T00:02:18+00:00",
       "source": "Gears of War · MX",
       "category": "noticias"
-    },
-    {
-      "id": "bad93cb795304dbe64d39972a9ed83b7203882c2a2de3e8cda982d58586f9d1c",
-      "title": "Best Xbox Black Friday Deals (2026) for Games and Controllers - The Nerd Stash",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1ZJcExmVURXQks1RU1BR1VkU3U1WDMzZ1Vjdk9abGpBS1Q5YjFrc2xZZWY3Ymd0dWNURk1NajllYU1SOTctQ2VFV0g3V0lvb0Rocjh2WXJKNU9QdWdzWTRJTHE1dHpoc25nN2FGelJUOWl5a1NtNFV2TS1Kcnh0TjBvQldXTWltNGJCeWt3?oc=5",
-      "summary": "Best Xbox Black Friday Deals (2026) for Games and Controllers The Nerd Stash",
-      "published": "2026-11-26T22:33:59+00:00",
-      "source": "Gears E-Day",
-      "category": "oficial"
-    },
-    {
-      "id": "ee98c420a6f9be1d03fad4e1db17f0a471775a9f4237fa74eff13838d1b1417e",
-      "title": "GTA VI tiene dos estaciones de radio secretas que no aparecen en el mapa: así puedes desbloquear The Vault y Sniper of La Perle - 3DJuegos México",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdUVxam9YTVkzVmI3d09YMjRLSHh0bGx6WXNkZ1U0azdxaGcxT3Jzd2dZVC1iZzQ1T2lUcXotcUljZDZhVHBORXBtSEYyYmxkRjA0ckpHak9nR2xWQkNqUzNTWE1US1JXclpkMHB6OW53dGxfb19nSENUUzFlWWdvbjU3YS00cXEzS0xfc3djcFRiQnU3SjVHMVE2TmtnSjJVb0hpX2Nvc0M3NXhxTHVESk12TWRtcVdfdHpiQVRrZV9jM3ZUS1dWWXlUZ21ERUZSZmp3QUg1MVdUTGhqNGFTdDln0gHnAUFVX3lxTE1DclNiY2ZxOTFKdjhOZ0lMVVRFbzAteXlLVHExeTRVTUF4QzVyUmdhUWt2R0xPd2lvZF83WjZvWS1CZ2dxUjFwSUJPTTk5c0NUNXNSdmdNREhRcDNkWk00cVFZVUdYdWxaRDN3TXRRTjdUaXRuVzNaYnlDU2lDRHJ0cG5IemRFNjNSS3N5eDg1dzZsNUZRNnR1UnZWdXlUMFV1OVhvdWZJbFdwVjZBZW9tWjVqSDk3UFd1LV91cGFVX0xFcGNIelk1UTZoMzgxRU41S0FSbEstNnpNcnloWXh4WEEyd2IxUQ?oc=5",
-      "summary": "GTA VI tiene dos estaciones de radio secretas que no aparecen en el mapa: así puedes desbloquear The Vault y Sniper of La Perle 3DJuegos México",
-      "published": "2026-11-26T19:30:25+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "07b47a0047bc2966546c29c794297ac04dc7a6de076a37886f4fbf5c32124eb6",
-      "title": "Ofertas de Xbox por Black Friday 2026: hasta 80% de descuento desde el 19 de noviembre - games.gg",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWdJcndTd1hfQVZfdy0tR2didmxpQmRvRlVvV0M5dV9CdjZOTnBJbHBhT0dwbVJ2Zm5iMDRzM1lxYWtldHVyel9kVzR2ckpINWxVSF9ZRnd0WTZ1bWY2NFlCaGxVc0hFYkxGTl9hQUdkZlJZMHZFQ3RENTNFVW9KWkI1TTZ0bWhmX0E5SXFIbklzamtMWmg4TlRHS1JTVHI2?oc=5",
-      "summary": "Ofertas de Xbox por Black Friday 2026: hasta 80% de descuento desde el 19 de noviembre games.gg",
-      "published": "2026-11-26T19:07:42+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "43f18c9849a249c071f519e4a345073f18e135703772ade8efd4bc9dc28b2b82",
-      "title": "Best Gaming PC and SSD Black Friday Deals 2026: Lenovo, Alienware, and More - Beebom",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xOVNDZjJMamJIVUpxN3pjOGtZSVpOTi1sSl9oRkxyWUpwYjY5dVdKeHpZeHhqMW5UTlMzdkZ5MlNwOVFkNW9ZLTdaSzJETXBLTWEwOTl1aUd1amlTMDJqMmpDTzEzenhFeTZ6UVh4QdIBdEFVX3lxTE1tTnBpT0p3MUZ3NHlCcldUUGNBSlkySlRycFdORzlWczVxUVlUQjltaVNKS0huWjhzc1pOS1dLN014QzNQOXRhWkdvOGNrN1JrWEJoTmRpU2JGOWQyZWxnRlhNdV8xcUV5VUFqMmpoNzd2TFl2?oc=5",
-      "summary": "Best Gaming PC and SSD Black Friday Deals 2026: Lenovo, Alienware, and More Beebom",
-      "published": "2026-11-26T18:41:24+00:00",
-      "source": "Gears of War · global",
-      "category": "noticias"
-    },
-    {
-      "id": "1d5528c737f7af2fa588e18c75756554d067078b67bbb988c1fafd73f430650a",
-      "title": "Zelda: Ocarina of Time para Switch 2 recibe actualización para corregir el bug que impedía pasar una misión importante - 3DJuegos México",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVdHOTc2TS13Mlg5RU0tajRreWhORWZIdzZubklJTUxBZ0laeWZxWlNvcUFBU1hHREJGS194X3dOOElnbjZ0YlVMR0swZDVYbzc5V04tX2Iwb3kzZUV0VjdwOG1fWldzOGFDcGswNHNoX2FqekNaaXhjQTlIb3pIcUVwTWhZektYY1JFMDFYNTZGejM1aXhsRnZwSHlacFU2QUVpbEpnUmp2dEttUmNIUVpQTGxMZzJvWlJ0RDZfS3l3bERsel9FbldMbEpfNkdDZUQ4azZjOFUzMWhqNHfSAeMBQVVfeXFMTkk0TlZnTVRsVjhZeUxybWZMN3dqUkFrNF9QV0NyOEVGSmtwSEJGbTZ1RXhZZXAtVE81TGtuWnBTSF94ZHEzelQ5OGViMXdKcnFRcGYtXzhuMU9IdUxvZG1kVkZhSEc5WnExbVBiSzRjRnRENl91SEtlMVJ3QzZxRjR1YmVNVUVRMXVTTHhKSUVFYmV0NUZJbmc4OGlzVXR1N3FlLTh1LWQzNnFxbVVvckV4bXZOM0thQWdMWlZzUVdOaHh6cWxfZWxUeTBCZ3Q2UzZDTEl2cTlzdGZMNmgxVzVMYzg?oc=5",
-      "summary": "Zelda: Ocarina of Time para Switch 2 recibe actualización para corregir el bug que impedía pasar una misión importante 3DJuegos México",
-      "published": "2026-11-26T18:30:25+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "af660210acfa99d0bf541e0cf8a9a227e79b300c44727419d72ff098023fa06c",
-      "title": "Los trabajadores de Rockstar dicen no a la formación del sindicato Rockstar Game Workers Union - Vandal",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR1Q0SDRTWWNCZHBKLVlhcDFxbXp0RWFtbmFIOVlLNVhkUmpQMjlWNFBTNGN3ellQVFFsY00tWG85UDY1S1JoNHY5UHFqLWVKcEEtODNXQnJlbGMxMVdLQ0pWOWlEOG84ODRNTXFKTXk0ZHdaY0drNG1xTEpfVWpPbUVJUkpDM2xuZGc1T2Jmbk5XUGF3NnJnMTZwRzNUejREWDdUNlFTTDlrUU9fVTFEQ25XXzU5bFZmdlBjdXRiQWFjM3ZrelU5UGlPdDE2RDloVXoxdkczUVZOM1lwRm9SREFGaUd1d9IB6wFBVV95cUxOWkt2MEl2eGhOVHpyUEJSWnYxNzBWTlltTjJYLW8xLXYwZ3dhQnJ1OW1kOVA5YzZTSmVOaTR2MmJibXZtTjFxbjhuVzRYY2hPVl9Fdm9RYkNtUEhXb2U5VjFNV0hvVUhFUzQ3UkZHMWJ4TjEycXlEcklYVG50T3MyQmFENXpmOHoxbkdTNlVfTTh2bWhwZEVmbWdnaXMybjJGNXVfSGJOdVdEcmVtSVJEQ0VjdDNHUHRVcTczYnZ6bUFYQ1NwVEtQcGFVWi1JWERsS3AtSUg2VjV4cUYxNzFLZWpIbjFueFdLWkRn?oc=5",
-      "summary": "Los trabajadores de Rockstar dicen no a la formación del sindicato Rockstar Game Workers Union Vandal",
-      "published": "2026-11-26T16:22:00+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "d8b27533c3fadbcfdf68c38b17df37ad7736626fdc9e59030c6021904a010cab",
-      "title": "REFLEXIONES DE LA TEMPORADA 1 DE GEARS OF WAR E-DAY",
-      "url": "https://www.youtube.com/watch?v=HldOtk1QVqI",
-      "summary": "",
-      "published": "2026-11-26T15:00:06+00:00",
-      "source": "EMK EyeOfTiger · YouTube",
-      "category": "creador"
-    },
-    {
-      "id": "a33ee1dc2d6abafeb495d0fa4872aad2f8bd9ae41d0238bd3e7721076770507e",
-      "title": "5 Biggest Xbox Black Friday Deals to Jump on Before the Sale Ends - ComicBook.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2Z3bkEyeU8tN3hPN3JISXJrUEwzWnROT1lURmVicWY3OGZVcnd1U2lmam1sMFpLZEdRblVpSHExbmxsT3l4V3R5cm1BanRxQmJEZTh6dm92OXh0Sk9ZV2VrVDliRkVtdUVtMFdXV0VlVnotTWhGTE9haXQ4YW9td3Uxbk9UWEgyemY2dTFPVFNsUkFRU2I1WWQ2Q0lPa2hwLUE?oc=5",
-      "summary": "5 Biggest Xbox Black Friday Deals to Jump on Before the Sale Ends ComicBook.com",
-      "published": "2026-11-26T15:00:00+00:00",
-      "source": "Gears E-Day",
-      "category": "oficial"
-    },
-    {
-      "id": "06260b928e3530af0d52957e67a08a70178f5ba523fd6124f5f67e325d0c6326",
-      "title": "Star Wars: Galactic Racer Free Update Adds Private Lobbies and Podracers - Happy Gamer",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXFfTkpUZW5aU2I4ZnhQYzJwZ085UHkzc3loYnpheVlILVNqSXZEcllHYjBCY0ZPdnhHYW5uQW03ZXVGR0dlSU1NeUhQaVpraEhfS0JGWHJzN0lYTElYZmczenhhUkd5bmc3bDFULVRrUkVibzl5eFNGR2dZcW5CSGhPek9rbF9MT2tIc0lnYlNmVGx4WndEbQ?oc=5",
-      "summary": "Star Wars: Galactic Racer Free Update Adds Private Lobbies and Podracers Happy Gamer",
-      "published": "2026-11-26T11:57:20+00:00",
-      "source": "Gears E-Day",
-      "category": "oficial"
-    },
-    {
-      "id": "d7e86b6a9e0cc76d27e3dc3fc7b04e4c19a7adb6dce83c1328b190b282de5a79",
-      "title": "Game Pass in Nigeria: Xbox link led to UK prices - TheRadar",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWNJNTBOVUZfODU2alJPWnZERlBGQWVRLXRGYUtRcDYtejk4WGxTVldrWVBmZl8yWWpURGNTcko2VGwtXy15MmZwQ20xS3Ffa3pHUlVoRzJHSXROSGg5aGhkNUNMMHdyeVk2aWx4RVFEc2tvdFZHYXh1SnFtQVlwalliLU9xV0FWNWVudlpxUFBKRDZHN1R1WmdIZ1BCam9Ta3dRYWZ5UGRXRVlKTTFBRjB6VWZCeHM?oc=5",
-      "summary": "Game Pass in Nigeria: Xbox link led to UK prices TheRadar",
-      "published": "2026-11-26T11:45:01+00:00",
-      "source": "Gears of War · global",
-      "category": "noticias"
-    },
-    {
-      "id": "9895045fd29d3b3c03874b2d716aa8aba121b36367c1bb36e55c968613426510",
-      "title": "Uno por uno, los seis videojuegos nominados al GOTY en The Game Awards 2026 - Aire de Santa Fe",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVNidjVzSWN1WE5WUHoyMU54MDZPbHdtcFgzTDFyWEhROS0tekxRN3ozWXNKRWdGaFNBS1gwbzFWNEk5N1BacGtFMTlIZE01Y2FiNk81U3lwVGdpV3pxYmpOWkRrOXd4SXNVUnVBLU4xNkgwZXhyWWJTRnlpRkRfeUdJaU5saGtJLURxS1NiSnBHVnpJbUZBanp4SHowNjU1V2VpYnk2QjFCVHB0V01zY2ljanBBZw?oc=5",
-      "summary": "Uno por uno, los seis videojuegos nominados al GOTY en The Game Awards 2026 Aire de Santa Fe",
-      "published": "2026-11-26T11:12:00+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "afab81a1de714706f860908b06c834833c375a8d1d187dc1008afce31b932ad3",
-      "title": "Best Xbox Black Friday Deals 2026: Consoles, Games, and Accessories - Beebom",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUTk1MQmpMTFU5Wl9vaDlpR28wLW9wMmpPdktuZ0ZkMHVReVdwalZ2clZnQ0VGZldzWVpmUURWUGVVbjZfNXRscEdZaHBRSmNBdzF4X25hcjlXVzhSOUFXZWM5SdIBaEFVX3lxTE10X3pFTDl1Z1lLQWlFcWRkSDdNMVJNbGE0eUJJRG1IMjY4ZnFiVTk4Q0dpZlVlZHZBRDNadFNjYWxjdmVBWkVuS0RNQUZvLXZaQTk2RjVIT0sxTnNQc1BuekliUjd1emVp?oc=5",
-      "summary": "Best Xbox Black Friday Deals 2026: Consoles, Games, and Accessories Beebom",
-      "published": "2026-11-26T10:02:25+00:00",
-      "source": "Gears E-Day",
-      "category": "oficial"
-    },
-    {
-      "id": "8540048de365d3fa91a5fec1050548dc3ac699d85a9d9eb0eedc69b9d2f65dc4",
-      "title": "Este estudio español retrasó su metroidvania para evitar a Silksong, pero ahora temen coincidir con su DLC gratuito - Vandal",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdTdTaDNWOGtLNUFQMWM1bUJrRHF4dlUzSndTbDk3TUFYSUo3N2hKb0RXZ2lOcDlEN1UyWVAwVHB5QzN6YzJ2SDF2Mk5DRmVnZE9DRkhrdHJ0UmtHZHBLelJoZ2hPOTdjQ1BTWWxkOGJoTWxEQ01wREZhT3Y4bjRJM3h1UFVRWWJRSDlmT1hmTlhDRHU1d01fOHpobjVMLTlkSzlwbDAwME5TS0xxR2ltZ1d2Rkw4RFU4Vmc5amxIaS1vS1pWLXNhTzgxOGltemtFR0VEd1hFN3QwSTVzRjhSclpsVndJa3p6VFNZUHRlZlVlVFg5S3fSAfsBQVVfeXFMUHQwWDRhb0NYdG5rcHlvWlJXV3FVWGxmS0s0QmdIdG9lbHVuX0hpS3VUQ1JXbXkxcnhVRnBBN1J3dnREaDlGR2VDUkhnQjEwQm13Q3ZwZm5uS3o1LWNOdUhXb2hIZ3JSNjdMcmRBQjhUUVpfbnlzSDBFcC0wZU5MXzVHQmlkMzlPd0huSkJxZnBXTG5ENGk3R3lLcHFhak5rNnphSE9lb1BoRXRDdU1WX2J0bUd0MzJPOWpldDdqellCQUZ6TnVZUFNSbmVpVVBhdjhoUnBDQ184TTdhZElacWd0c3I5SlNYTGlVUTd0WXZWajRFc1A5Qzc3NHc?oc=5",
-      "summary": "Este estudio español retrasó su metroidvania para evitar a Silksong, pero ahora temen coincidir con su DLC gratuito Vandal",
-      "published": "2026-11-26T08:33:00+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "22bb1d8915af9f8a363e5899b0eeb46d414d2b53b2c5a6854e1a754bb53d09ad",
-      "title": "Nintendo actualiza Zelda Ocarina of Time Remake: ¿Qué cambia y añade exactamente el nuevo parche 1.1.2? - Vandal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTXZzSDNaNTg0N3ozaFY5WUlEaVRKYlpocnloOGtKelplRnN4VWpwTGJ3TDMxX2loVjdTMEdjYzlMYzNVenRxTXRoZ2dGVnBKYk9iajdvR2NlN0h0Y0l5QkJZaFlKMEotM2JCQ3Z4WnpHWjg0TzFZam93Z1B5cHFjWEFfeFdhS005a3dyS2dyWWg5ak82LVk0TS1tanRTbUVZMzkwSmxvYlNaWDZwOHpkYVRLbEpjdmZPdmNvWjVvZ2FyeVZBMXRBQlNwLUtwd0ZvMWZIcDZIS0JWd2g1eDF1VdIB5gFBVV95cUxOMnBuN1kyS0I3SUM5SU9waWd4M3dyU2h4OXlfTm91bEFKbWlBc1RQSUQ5ajduUW9KVFhHaVQ3LVBsN252NEJQeGJUeFVRSUpIUFBteFZCUmVzSW5EN21VMWRCLVVwRUtyYUVfc3o0b3RwWlRJM3lnanZVbVowcEFUamdPWk9qQjV3Nk9WSHRuUzF4VHoxcDdNZzhUQ3hCZGs4cjBPWjRQY19mWlRUOWcxcDVnV1NDeFRSMnljS3FBWHBlVFBwMWhEczVETG9kYnVhQ1BkQ0Q5NGhZRnB6RnBXVGQwQ1NvUQ?oc=5",
-      "summary": "Nintendo actualiza Zelda Ocarina of Time Remake: ¿Qué cambia y añade exactamente el nuevo parche 1.1.2? Vandal",
-      "published": "2026-11-26T08:30:00+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
-    },
-    {
-      "id": "c56ca004f9982e72669bdafd857a8d38f77e07216b675ae37616831c2c7cf071",
-      "title": "Pedri lidera por mucho el Team of the Week 11 de EA Sports FC 27 junto con Rabiot y Malen - Vandal",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzNPbzROcDhEX0lsREZTYlRBS0xWSGtMS1NsajdnaU9rakI4NGd2cG5icUlkRjJHQkxhcHR6NmFMN0htR3FrVjZ4dVo2dEdCUkZLdTBYNkNfTGFLbXlnZzVuWHdQV0taUTluOXUtTDNiM20yV09BaWUtRllPWWNiWUlrVTVTcmpJQkJldk1FNk96akpSLTNKQ3p0X2hUSWJCTXRHQ1BKdDk3ZHpKLXpOMdIBtgFBVV95cUxNVTQ2TlZiTmFmS3l4QURfT3FFbGRfbXhDWEp0VUpGMXFWcjFYQlQ5Tk5TbDNsbzd2MDhFeU5Odk9pT0ZnaWtYT1BRUEIxbGxCcGNCS0c0enJOY0FkZkxGRzBxVjFvbk9CVjhMaVBQMEZjdVM2UW5vdHhpRjdPdW13cWlNNWItaUJHcHVrLWplR1ZCNmFRTE55NzN2QU0zN2VpODhWQXhpV0JDNWo5VGJWaHNvem80dw?oc=5",
-      "summary": "Pedri lidera por mucho el Team of the Week 11 de EA Sports FC 27 junto con Rabiot y Malen Vandal",
-      "published": "2026-11-26T07:09:00+00:00",
-      "source": "Gears of War · MX",
-      "category": "noticias"
     }
   ],
   "sources": [
     {
       "name": "Gears of War · MX",
-      "count": 44,
+      "count": 48,
       "error": null
     },
     {
       "name": "Gears of War · global",
-      "count": 52,
+      "count": 51,
       "error": null
     },
     {
       "name": "Gears E-Day",
-      "count": 43,
+      "count": 40,
       "error": null
     },
     {
       "name": "The Coalition",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
